@@ -15,3 +15,5 @@ This client-side mod replaces Minecraft's stiff, step-by-step default scrolling 
 
 ### 🙏 Credits:
 * Based on the original **Smooth Scrolling** mod for modern Minecraft versions.
+
+Co-authored-by: Claude <noreply@anthropic.com>
